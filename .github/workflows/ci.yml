@@ -108,7 +108,7 @@ jobs:
         with:
           go-version-file: go.mod
           cache: true
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           # Pin explicitly: action v7+ is required for golangci-lint v2, and
           # only v2 releases are built with a Go version that supports the
